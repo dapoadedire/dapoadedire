@@ -54,7 +54,7 @@ i build with react, next.js, and typescript — but i’m also exploring backend
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 December 2026 - To: 29 December 2026
+From: 23 December 2026 - To: 30 December 2026
 
 Total Time: 1 hr 46 mins
 
